@@ -1,0 +1,58 @@
+name: Publish Staged Public APK Release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "releases/v*/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Publish newest staged APK release using built-in GITHUB_TOKEN
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          LATEST_DIR="$(ls -1d releases/v* 2>/dev/null | sort -V | tail -n 1 || true)"
+          if [[ -z "$LATEST_DIR" ]]; then
+            echo "No staged release folder found under releases/."
+            exit 0
+          fi
+          TAG="$(basename "$LATEST_DIR")"
+          APK="$(ls -1 "$LATEST_DIR"/FrontierScope-Mobile-*.apk | head -n 1)"
+          META="$LATEST_DIR/latest.json"
+          SUMS="$LATEST_DIR/SHA256SUMS.txt"
+
+          # Safety check: refuse private/source/key files in public repo
+          if ls -1 "$LATEST_DIR" | grep -iqE '\.(zip|csv|keystore|jks|pem|key)$'; then
+            echo "Forbidden file detected in $LATEST_DIR — aborting." >&2
+            exit 1
+          fi
+
+          # Verify APK SHA-256 matches latest.json before publishing
+          EXPECTED_SHA="$(python3 -c "import json; print(json.load(open('$META'))['sha256'])")"
+          ACTUAL_SHA="$(sha256sum "$APK" | awk '{print $1}')"
+          if [[ "$EXPECTED_SHA" != "$ACTUAL_SHA" ]]; then
+            echo "SHA-256 mismatch: $ACTUAL_SHA vs $EXPECTED_SHA" >&2
+            exit 1
+          fi
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists — skipping."
+            exit 0
+          fi
+
+          NOTES="$(python3 -c "import json; print(json.load(open('$META')).get('changelog', ''))")"
+          gh release create "$TAG" "$APK" "$META" "$SUMS" \
+            --title "FrontierScope Mobile $TAG" \
+            --notes "$NOTES" \
+            --latest
+          echo "Published $TAG anonymously via built-in GITHUB_TOKEN."

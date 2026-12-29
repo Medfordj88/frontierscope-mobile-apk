@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 9,
+  "versionName": "0.3.5",
+  "apkUrl": "https://github.com/Medfordj88/frontierscope-mobile-apk/releases/download/v0.3.5/FrontierScope-Mobile-0.3.5.apk",
+  "sha256": "2498d703edb5988ff859e5a3ddcc68202809814c124254d29b3ac748eab00eaa",
+  "apkSizeBytes": 11159721,
+  "publishedUtc": "2026-12-29T17:11:10Z",
+  "changelog": "versionCode: 9\n\n- Native read-only 14-pin Nissan CONSULT D1 fault code scanner (experimental, engine only)\n- Combined Diagnostic Scan (CONSULT D1 + Generic OBD-II) with partial-failure protection\n- Fixed diagnostic log truncation bug (incremental persistent logs separated from raw traces)\n- Dual-adapter failure isolation, InitOrder, optional ATSP3 fallback & mid-recording reconnect\n- Complete redacted Session ZIP export & checksum-verified reimport\n- Experimental Extended 19-register ED mode with overflow sidecar"
+}
