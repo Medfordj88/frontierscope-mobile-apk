@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 11,
+  "versionName": "0.3.7",
+  "apkUrl": "https://github.com/Medfordj88/frontierscope-mobile-apk/releases/download/v0.3.7/FrontierScope-Mobile-0.3.7.apk",
+  "sha256": "dbc8d964ffffbb780472eb8ce0609680df5a21b1c60a537007ae6f18abae6972",
+  "apkSizeBytes": 11225257,
+  "publishedUtc": "2026-12-29T21:35:53Z",
+  "changelog": "versionCode: 11\n\n- ALL_VALIDATED now includes the full 27-byte historical 4S021 candidate union (24 accepted starts + 01/05/15 companions); EXTENDED_19 preserved as fixed 19B preset\n- Multibyte pairs (00/01, 04/05, 14/15) stay strictly atomic across negotiation, fallback, and rotation\n- Wired persistent, resumable read-only hardware discovery (Resume Discovery, Re-test Rejected, Pause/Cancel, Export) + frozen session snapshots in ZIP exports\n- Added AutoValidator for automatic ED<->OBD scaling & contradiction detection\n- Imported PLMS Ver. 2 EA A/T transmission reference (kept separate from ED, accessibility unresolved) and ED conflict notes\n- Documented candidate D1 5D 05 <-> OBD P1776 (Nissan 0513, unverified) cross-interface association"
+}
