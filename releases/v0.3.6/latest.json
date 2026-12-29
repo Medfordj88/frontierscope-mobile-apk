@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 10,
+  "versionName": "0.3.6",
+  "apkUrl": "https://github.com/Medfordj88/frontierscope-mobile-apk/releases/download/v0.3.6/FrontierScope-Mobile-0.3.6.apk",
+  "sha256": "87bab393ab9ad1a05718e1614cbdda00ff2ee07e059368928f599942541f6b64",
+  "apkSizeBytes": 11208873,
+  "publishedUtc": "2026-12-29T20:01:13Z",
+  "changelog": "versionCode: 10\n\n- Removed 16-byte CONSULT ED truncation; negotiates up to 20B simultaneous payload (attempts all 19 immediately, falls back 19->18->17->16 only if rejected)\n- Per-ECU capability cache with Re-test Payload control\n- Automatic register rotation only when supported regs exceed validated capacity (RPM/speed/coolant kept in every group)\n- Overdrive & repeated ON/OFF marker correlation (normal & inverted polarity, pre/post lag, false transitions, numeric separation)\n- Recovered exact 4S021 24 accepted / 16 rejected / 81 untested register catalog + 40-item factory CONSULT-II matrix + Discovery Dashboard\n- Complete ZIP exports now include register_catalog.json, discovery_results.json, parameter_coverage.json, payload_capabilities.json, and mapping_evidence.json"
+}
