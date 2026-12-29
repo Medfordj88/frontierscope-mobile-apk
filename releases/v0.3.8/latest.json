@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 12,
+  "versionName": "0.3.8",
+  "apkUrl": "https://github.com/Medfordj88/frontierscope-mobile-apk/releases/download/v0.3.8/FrontierScope-Mobile-0.3.8.apk",
+  "sha256": "d750aae25d35e95e302b58402a562f7a59a96ac5ebd3df1154e3e71fa2089378",
+  "apkSizeBytes": 11225257,
+  "publishedUtc": "2026-12-29T22:31:11Z",
+  "changelog": "versionCode: 12\n\n- Full release notes now show for every update (no 500-char cutoff, scrollable)\n- Update banner and notifications show the real first change instead of versionCode\n- Automatic one-time 'What's new' popup appears after installing any future update\n- Added a 'Release Notes' button in Sessions -> App Updates even when already up to date"
+}
