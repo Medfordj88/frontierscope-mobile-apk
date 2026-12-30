@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 14,
+  "versionName": "0.3.10",
+  "apkUrl": "https://github.com/Medfordj88/frontierscope-mobile-apk/releases/download/v0.3.10/FrontierScope-Mobile-0.3.10.apk",
+  "sha256": "fc51079756984f825f22b4fbca758df7d667f4da57af73c3db4fdb320fb68c16",
+  "apkSizeBytes": 11274417,
+  "publishedUtc": "2026-12-30T15:18:00Z",
+  "changelog": "versionCode: 14\n\n- New Settings menu (top-right gear icon next to Dash)\n- Display Units right at the top: one-tap US / Imperial or Metric presets plus individual Speed (mph/km/h), Temperature (°F/°C), and Pressure (psi/kPa) toggles\n- Dashboard gauges, graph legend, and live values list switch units right away while saved recordings stay desktop-compatible\n- Moved connection options, raw logging, export folder, marker/profile manager, and App Updates into Settings to clean up Live and Sessions\n- Update banner now opens Settings directly"
+}
