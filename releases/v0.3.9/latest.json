@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 13,
+  "versionName": "0.3.9",
+  "apkUrl": "https://github.com/Medfordj88/frontierscope-mobile-apk/releases/download/v0.3.9/FrontierScope-Mobile-0.3.9.apk",
+  "sha256": "13cd0ba6704dd56a9339390e955df922b2c219931078e01036dc1c4a5a8468cc",
+  "apkSizeBytes": 11258025,
+  "publishedUtc": "2026-12-30T15:09:00Z",
+  "changelog": "versionCode: 13\n\n- New Live Dashboard button in the top bar (keeps all 6 bottom tabs roomy)\n- 4 big selectable gauge cards (default: RPM, Speed, Coolant Temp, Throttle) with 32-segment bar meters\n- Live multi-line graph plotting up to 4 readings at once with independent auto-scaling and gap breaks\n- Time range buttons (10s, 30s, 60s, 120s, All), purple dashed marker lines, and touch-drag cursor to inspect past values\n- Live Values list underneath with raw hex/binary for ED registers; works in live, simulated, and replay modes"
+}
