@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 18,
+  "versionName": "0.3.14",
+  "apkUrl": "https://github.com/Medfordj88/frontierscope-mobile-apk/releases/download/v0.3.14/FrontierScope-Mobile-0.3.14.apk",
+  "sha256": "bbb97927bdaa43da7bc2031971a1984c53299502b140f217f21c8e80c99824c5",
+  "apkSizeBytes": 11290805,
+  "publishedUtc": "2026-12-30T16:15:00Z",
+  "changelog": "versionCode: 18\n\n- Added a Connect button right on the Dashboard to watch live gauges and graphs without recording or saving any files\n- Switches to a Disconnect button and shows a MONITOR badge while connected in monitor-only mode\n- Keeps memory flat during long drives and stops cleanly without writing any CSV or session files"
+}
