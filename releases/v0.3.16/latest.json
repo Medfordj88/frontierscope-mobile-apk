@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 20,
+  "versionName": "0.3.16",
+  "apkUrl": "https://github.com/Medfordj88/frontierscope-mobile-apk/releases/download/v0.3.16/FrontierScope-Mobile-0.3.16.apk",
+  "sha256": "5d0f4ea5a0f34de192053dc7e1096999c3641ee9f2bcea51b2e91039f2a66942",
+  "apkSizeBytes": 11290805,
+  "publishedUtc": "2026-12-30T18:16:00Z",
+  "changelog": "versionCode: 20\n\n- All Supported mode now dynamically includes ALL accepted registers from your ECU discovery catalog (not just 27)\n- Keeps multi-byte pairs (00/01, 04/05, 14/15, 33/34, 38/39) and fuel trims (1A/1C) together in the same rotation group\n- Honest separate coverage reporting: Requested coverage vs Accepted catalog coverage + estimated cycle time\n- Fixed ignition timing formula to 70 - R16 (matches all 12 highway OBD checks within 1°)\n- Added CONSULT III+ factory mappings: R10 (EGR V), R29 (purge %), R2A (fuel tank °C), R32 (load %), R33+R34 (base fuel), R35 (rear O2 V), R37 (TPS %), R38+R39 (MAF g/s), R3A/R4A (pressure V)\n- Expanded LSB-0 bit maps (R13.0 correlated, R20.2 TCC SOL/V, R20.4, R21.0/.7, R30.2/.4/.6, R31.7, R49.2) and Transmission / TCC read-only preset prioritizing R20\n- Added Fast 2s, Balanced 3s, Extended 5s, and 10s rotation dwell presets in Settings"
+}
