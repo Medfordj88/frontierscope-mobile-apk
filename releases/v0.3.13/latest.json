@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 17,
+  "versionName": "0.3.13",
+  "apkUrl": "https://github.com/Medfordj88/frontierscope-mobile-apk/releases/download/v0.3.13/FrontierScope-Mobile-0.3.13.apk",
+  "sha256": "73dea7fe773fd3b06a70a89d9db67dc5964c2695b6afdbab4750ac1da928116e",
+  "apkSizeBytes": 11290805,
+  "publishedUtc": "2026-12-30T16:10:00Z",
+  "changelog": "versionCode: 17\n\n- Fixed urgent save failure ('Key R04 is missing in the map') when recording 27 rotating ED registers across 19-byte groups\n- Correlation, event window, and cross-session analysis now use the union of ED register keys across all frames and skip missing values without substituting zero\n- Separated recording saving from report generation so an analysis error can never block saving or exporting your data\n- Added one-tap Report button on saved sessions to regenerate reports anytime\n- Cleared stuck STREAMING indicators after any stop or save failure"
+}
