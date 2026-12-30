@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 19,
+  "versionName": "0.3.15",
+  "apkUrl": "https://github.com/Medfordj88/frontierscope-mobile-apk/releases/download/v0.3.15/FrontierScope-Mobile-0.3.15.apk",
+  "sha256": "0518adc3ecb313a5b57361317e90dd09124a8cb9fd02f631bfc92503fdd9cad3",
+  "apkSizeBytes": 11290801,
+  "publishedUtc": "2026-12-30T16:22:00Z",
+  "changelog": "versionCode: 19\n\n- Tapping Export on the Discover coverage card now opens a popup asking to Copy Text or Save File\n- Copy Text puts the full discovery report straight on your clipboard for easy pasting\n- Also highlights CORRELATED results cleanly in green under Automatic ED <-> OBD Validation"
+}
