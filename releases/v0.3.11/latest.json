@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 15,
+  "versionName": "0.3.11",
+  "apkUrl": "https://github.com/Medfordj88/frontierscope-mobile-apk/releases/download/v0.3.11/FrontierScope-Mobile-0.3.11.apk",
+  "sha256": "b9d6008e156ccf5954f24a1c69a208e8917e15c8297854f9be9d101ab93d3a5e",
+  "apkSizeBytes": 11290801,
+  "publishedUtc": "2026-12-30T15:46:00Z",
+  "changelog": "versionCode: 15\n\n- Keep screen awake while recording (on by default; toggle in Settings -> Recording & Storage)\n- Reconciled all 40 surveyed 4S021 registers and all 40 factory monitor parameters into one shared catalog with confidence badges (Verified, Correlated, Candidate, Check scale, Unknown)\n- Updated 4S021 leads: EVAP purge (R29, IDR gated), fuel tank temp (R2A), base fuel pair (R33+R34), MAF pair (R38+R39), EVAP pressure voltage (R3A), and timing check-scale flag (R16)\n- Added dedicated read-only P1776 / TCC preset (R20, R31, R56, R57, R58) and R34/R39 companion candidates\n- Dashboard now shows real register names and confidence labels with a one-tap Show Raw toggle for hex/binary\n- AutoValidator now checks all 12 synchronized OBD PIDs without auto-promoting correlations"
+}
