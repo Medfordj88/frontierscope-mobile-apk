@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 16,
+  "versionName": "0.3.12",
+  "apkUrl": "https://github.com/Medfordj88/frontierscope-mobile-apk/releases/download/v0.3.12/FrontierScope-Mobile-0.3.12.apk",
+  "sha256": "99577d5850a534e310396ca4d30161bb04bbbe4bf19222eaad1b3aa9f239a344",
+  "apkSizeBytes": 11290805,
+  "publishedUtc": "2026-12-30T15:52:00Z",
+  "changelog": "versionCode: 16\n\n- Fixed Dashboard Live Values rows jumping up and down during register rotation or slow OBD updates\n- Once a reading appears during a session, its row stays locked in place and gently dims with its age if waiting for its next turn\n- Cleaner two-line row layout so long register names and confidence badges never get cut off"
+}
