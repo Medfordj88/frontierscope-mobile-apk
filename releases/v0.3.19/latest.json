@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 23,
+  "versionName": "0.3.19",
+  "apkUrl": "https://github.com/Medfordj88/frontierscope-mobile-apk/releases/download/v0.3.19/FrontierScope-Mobile-0.3.19.apk",
+  "sha256": "b65934bf1c0b0f24cf0b8966aa829c0a8f542e4f09deff56282237f2ab8c0c21",
+  "apkSizeBytes": 11314024,
+  "publishedUtc": "2026-12-30T21:11:00Z",
+  "changelog": "versionCode: 23\n\nFrontierScope Mobile 0.3.19\n\n• All Supported on the 4S021 starts with a bounded 19-byte subscription and rotates through the saved register catalog. Coverage counts actual samples.\n• A failed subscription gets a retry, recovery to the first group and smaller groups that keep paired registers together. Setup traces help diagnose missing samples.\n• Live → Hardware Adapters → Mini-VCI adds an optional cable test and ISO 9141 adapter-channel check. Disconnect the 14-pin CONSULT adapter first and confirm the physical cable. Both can share the same USB ID.\n• Recognizes the observed Mini-VCI keepalive reply and shows decoded adapter status. This experimental check does not initialize the ECU or read vehicle PIDs.\n• Existing production installs can update in place. Separate Lab app data stays in its original app."
+}
